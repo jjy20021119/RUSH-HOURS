@@ -1,0 +1,12 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #2d4a1e;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+}

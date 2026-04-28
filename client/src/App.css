@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #2d4a1e;
+  min-height: 100vh;
+}
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-main {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Display Area */
+.display-area {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 520px;
+}
+
+.display-card {
+  background: rgba(255, 251, 240, 0.92);
+  border: 3px solid #7a4a0c;
+  border-radius: 4px;
+  padding: 14px 16px;
+  box-shadow: 3px 3px 0 #3a1c00;
+}
+
+.display-card-tag {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 7px;
+  color: #8c6810;
+  display: block;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.display-card-text {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 8px;
+  color: #3a2008;
+  line-height: 1.8;
+  word-break: break-word;
+}
